@@ -2,6 +2,8 @@
 <html lang="en-ZA">
 <head>
 <meta charset="utf-8">
+<!-- Only our own scripts may run. Google Maps is the one outside frame allowed. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Even Faster | Electrician &amp; Plumber, Roodepoort, Krugersdorp, Randburg · 4.6★ from 84 reviews</title>
 <meta name="description" content="24/7 electrician and plumber for Krugersdorp, Roodepoort and Randburg. DB boards, COCs, geysers, inverters and repairs. 4.6★ from 84 Google reviews. Call 079 663 5498.">
@@ -126,7 +128,7 @@
     <aside class="callback" aria-labelledby="q-h">
       <h2 id="q-h">Get a quote on WhatsApp</h2>
       <p>Fill in 3 things. WhatsApp opens with your message ready, then add a photo.</p>
-      <form id="quote" novalidate>
+      <form method="dialog" id="quote" novalidate>
         <label for="q-job">What's the job?</label>
         <select id="q-job" name="job" required></select>
         <label for="q-area">Your area</label>

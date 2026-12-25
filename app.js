@@ -123,6 +123,6 @@
   $("#map-load").addEventListener("click", () => {
     const m = $("#map");
     m.classList.add("loaded");
-    m.innerHTML = `<iframe title="${S.mapTitle}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(S.address)}&output=embed"></iframe>`;
+    m.innerHTML = `<iframe title="${S.mapTitle}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.google.com/maps?q=${encodeURIComponent(S.address)}&output=embed"></iframe>`;
   });
 })();
